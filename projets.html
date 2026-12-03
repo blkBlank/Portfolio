@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Projets – Matheo Vanacker</title>
+    <meta name="description" content="Portfolio de Matheo Vanacker, étudiant en 2ᵉ année de prépa intégrée à ISEN Ouest.">
+    <link rel="icon" href="images/logo.webp">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="site-header">
+    </div>
+    <main>
+      <section>
+        <div class="eyebrow">Projets</div>
+        <h2>Portfolio</h2>
+        <div class="filters">
+          <label for="q">Recherche</label>
+          <input id="q" type="search" placeholder="Titre ou technologie…">
+          <label for="cat">Catégorie</label>
+          <select id="cat">
+            <option value="all">Toutes</option>
+          </select>
+          <label for="st">Statut</label>
+          <select id="st">
+            <option value="all">Tous</option>
+            <option value="done">Terminé</option>
+            <option value="wip">En cours</option>
+          </select>
+        </div>
+        <div class="grid" id="projects">
+        </div>
+        <p id="none" hidden>Aucun projet ne correspond à ta recherche.</p>
+      </section>
+    </main>
+    <div id="site-footer">
+    </div>
+    <script src="script.js">
+    </script>
+  </body>
+</html>
